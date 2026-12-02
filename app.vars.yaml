@@ -1,0 +1,4 @@
+healthPath: /healthz
+ingressPath: /defect-insight
+port: 8080
+replicas: 1
